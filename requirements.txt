@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+xgboost
+econml
+dowhy
+matplotlib
+seaborn
+plotly
+jupyter
+ipykernel
+pytest
